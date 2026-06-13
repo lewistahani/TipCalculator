@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <script>
+        //tip calculator logic goes here
+        "use strict";
+        //prompt for meal cost, tip percent
+        const meal = parseFloat(prompt("Enter the cost of the meal: "));
+        const tip = parseFloat(prompt("Enter the tip percentage: "));
+
+        // calculate tip amount and total cost
+        const tipAmount = meal * (tip / 100);
+        const totalCost = meal + tipAmount;
+
+        // display cost and round dollar amounts to 2 decimal places
+        let response = `Meal Cost: $${meal.toFixed(2)}\n`;
+        response += `Tip Percentage: ${(tip.toFixed(0))}%\n`;
+        response += `Tip amount: $${tipAmount.toFixed(2)}\n`;
+        response += `Total cost: $${totalCost.toFixed(2)}\n`;
+        alert(response);
+    </script>
+</body>
+</html>
